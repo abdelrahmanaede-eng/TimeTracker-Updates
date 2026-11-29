@@ -1,7 +1,7 @@
 {
-  "version": "1.4.5",
+  "version": "1.4.7",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.4.5/TimeTracker_Setup.exe",
-  "sha256": "1bca3fd2dda29687a2c61798c3cff951def6a7506fb30ea2eb9e5fb6b1713fac",
-  "notes": ""
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.4.7/TimeTracker_Setup.exe",
+  "sha256": "3d451c4cdfaf22ebed79d32baa241e6f6236e12acbd4a15505ad23ff1d48f0d5",
+  "notes": "login, signalR and integration V1"
 }

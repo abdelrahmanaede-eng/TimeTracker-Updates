@@ -1,7 +1,7 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.5.0/TimeTracker_Setup.exe",
-  "sha256": "78030255c4d32167e369488360339f9d1b908140202be74ff283a7cdb10ffce5",
-  "notes": ""
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.5.1/TimeTracker_Setup.exe",
+  "sha256": "8a5dd8ed271d6a740a1c121c2cc0c2ccf417f0ed77d6942dda004b2169744ba8",
+  "notes": "fix dashboard and setting and complete the requerments"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.6.2/TimeTracker_Setup.exe",
-  "sha256": "793814b3571e25d7888bcb2060e873663584b3eeea17b1100bcb1e3b2b7fb5b0",
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.6.3/TimeTracker_Setup.exe",
+  "sha256": "9e0359abb3bff24cb70761b4deab10d2ad2b7744c72a9779069320b377742aff",
   "signed": false,
   "publisher": "",
-  "notes": "يا مسهل الحال يارب"
+  "notes": ""
 }

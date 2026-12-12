@@ -1,9 +1,9 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.7.0/TimeTracker_Setup.exe",
-  "sha256": "bc33cfd5a4d5b981782f6c0c7ee2c1880840b4d5f7b72596eee6014f9bf27ad1",
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v1.7.1/TimeTracker_Setup.exe",
+  "sha256": "66dce134b75ee4e389ea1148e1aedce90cb67a302544c6c1a281b5be45f360d8",
   "signed": false,
   "publisher": "",
-  "notes": ""
+  "notes": "Overtime on a no-shift day is announced on every surface (toast, banner, summary). A project whose desktop tracker is blocked no longer shows a live Remote card. A quit reports clockOutSource=desktop_quit. APP_VERSION now matches the built installer (1.7.1)."
 }

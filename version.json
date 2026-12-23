@@ -1,15 +1,15 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.5",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v2.1.4/TimeTracker_Setup.exe",
-  "sha256": "c831787dde59de1bd0c2c422c314f6c05e6cdc2e95b03946031005ee92c93398",
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v2.1.5/TimeTracker_Setup.exe",
+  "sha256": "a4cda378dc54f3c40817ec22334cda1f62417c7473993d4ec254443a5e7d374d",
   "signed": true,
   "publisher": "CN=Bussma EA, O=Bussma, C=EG",
-  "notes": "",
+  "notes": "fix metting problem",
   "signature": {
     "algorithm": "RSASSA-PKCS1-v1_5-SHA256",
     "thumbprint": "DDE686F1F7DA13972F42A33176153053E3494F05",
     "certificate": "MIIDNDCCAhygAwIBAgIQTb3mB4HS0rNP1dbckrnyQDANBgkqhkiG9w0BAQsFADAyMQswCQYDVQQGEwJFRzEPMA0GA1UECgwGQnVzc21hMRIwEAYDVQQDDAlCdXNzbWEgRUEwHhcNMjYxMjE1MTAxNzUyWhcNMzYxMjE1MTAyNzUyWjAyMQswCQYDVQQGEwJFRzEPMA0GA1UECgwGQnVzc21hMRIwEAYDVQQDDAlCdXNzbWEgRUEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDAiubkIiUmV7qGEO7f/OumEeD54whINxIarF2juITmGc3O4A6zJuLzrVPfKE7J4RlY6rXBrOePhatXcVxdr5XFPfcvUwou2FsGW2m0RoST8DBUNYahuZcBOyKb5d5vd62MbhloPXXuKEdY7JF4H5AgD9v78ArJeDyuiB0RvDKZitOTnTp4I2fhWO8RzFul8di8a6KACEgf0mvCMBfLPtzW1JxTX9G0cwGdV5MvFaH/bfUy3m2K+qeH6Ed/1MAfFWHfp+srCTyEUiVGKn3tmw72ay84WRvXCn1eXtP8b8452e7a/hvlrem0rJlpQd57DL7DrWe0QDaW+EaW0j3myqzZAgMBAAGjRjBEMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAdBgNVHQ4EFgQUfUEV/hMdQkRRPM+QaC3T2+yzwHkwDQYJKoZIhvcNAQELBQADggEBAI/+wyxnSBbv6+wlePoeM7+p3JnUiHWUnXfJLp6/rHwbwDcZmap75KdBxcxPhTeERpBCTiojegkVU+A464zyFtxwzBhwFHz83bwdHuCWVBtcwcEC5gMQxVVkSXmmzl2xOf57q0MlqxVj4OPflNvQcmyqkASV7u91+oetF24zzF30nEhHPoFXXVLSAUhjCgqP6Al1uWUtiQMnMaQmDenMygraEW/r2iUQAcG9MnPZelcs+aDLWe9a/3drM4ETITO+cj6rifJPVjhx4zcVDgKV1DrnN7/zFD8QFdKwhBUtVH0iF7zGou9dqqx1C4Fwkc+QUcBU0+TMZsWWeSrvJpUXHrw=",
-    "value": "j+GtxfVR0n7b5EXNfH9iXEhdpUnuCSE1/FZTiyM1OdonlWiTfpl2kQi1M+YxqdAitDMzu3ezHv/gjM/3h8plRolMg1+vcjAWO37uymoDZ665gJgHqnv59VQ0omwKgXOuiZeTZw2EHOvT9HnU+UNvhCrNhjqLd7tsYAs1FyBe174HJHoxLdFyDFVhAx3KqwRt1GSZnh7Lsq6UyeJeW7HEYdXYsA0GybsyZaPKqErfxJykPiiAVj2LzBbIiIJ2Sh8XQLFtH0fOcWstbx6tZfArTWQ0UmMIiuvQt8ZYC7Z0NQQXnQ4AlVIVEyCOoe3YF3BVS0jC2SabaE698SHHvcQM6g=="
+    "value": "Keb1FOkVu3ZGTQrGmZ8uyPQbgP7+IDCr71UID27Wndndu4AA7s2poJduFIcsj9wbWlRY4w9HtTs0kkbAdSJPFxaSPlYssrltAiUTP7LLyv1C+gRMP2erxfTKH+eOYpKR+V836r3ooiY6nkGG6qj2/a4v7Hp/t/SkdF4o0ERlr5pKn6UDtXRI7LXi8gfAGpLHMznq4RaHL7CwQAhQxtd8aoRF7iCX0tf1FRvSKY8wBgYIVQxo8UhVOAFZ0D8nW2V0h4abBNk4Kkf2GIIXHYl14piwt6bNPS7kWgwM315KLh2WC/UqP42xycya9kQxDuZoUy5DH/n69Vh4lUSh2QmDEQ=="
   }
 }

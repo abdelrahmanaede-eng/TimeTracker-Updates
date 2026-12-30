@@ -1,15 +1,7 @@
 {
-  "version": "2.3.4",
+  "version": "2.3.5",
   "installer": "TimeTracker_Setup.exe",
-  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v2.3.4/TimeTracker_Setup.exe",
-  "sha256": "4da0bf61948233eefe0ab49f8624f1d80ab01333560f7f82a8da98ab2ef295cc",
-  "signed": true,
-  "publisher": "CN=Bussma EA, O=Bussma, C=EG",
-  "notes": "",
-  "signature": {
-    "algorithm": "RSASSA-PKCS1-v1_5-SHA256",
-    "thumbprint": "DDE686F1F7DA13972F42A33176153053E3494F05",
-    "certificate": "MIIDNDCCAhygAwIBAgIQTb3mB4HS0rNP1dbckrnyQDANBgkqhkiG9w0BAQsFADAyMQswCQYDVQQGEwJFRzEPMA0GA1UECgwGQnVzc21hMRIwEAYDVQQDDAlCdXNzbWEgRUEwHhcNMjYxMjE1MTAxNzUyWhcNMzYxMjE1MTAyNzUyWjAyMQswCQYDVQQGEwJFRzEPMA0GA1UECgwGQnVzc21hMRIwEAYDVQQDDAlCdXNzbWEgRUEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDAiubkIiUmV7qGEO7f/OumEeD54whINxIarF2juITmGc3O4A6zJuLzrVPfKE7J4RlY6rXBrOePhatXcVxdr5XFPfcvUwou2FsGW2m0RoST8DBUNYahuZcBOyKb5d5vd62MbhloPXXuKEdY7JF4H5AgD9v78ArJeDyuiB0RvDKZitOTnTp4I2fhWO8RzFul8di8a6KACEgf0mvCMBfLPtzW1JxTX9G0cwGdV5MvFaH/bfUy3m2K+qeH6Ed/1MAfFWHfp+srCTyEUiVGKn3tmw72ay84WRvXCn1eXtP8b8452e7a/hvlrem0rJlpQd57DL7DrWe0QDaW+EaW0j3myqzZAgMBAAGjRjBEMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAdBgNVHQ4EFgQUfUEV/hMdQkRRPM+QaC3T2+yzwHkwDQYJKoZIhvcNAQELBQADggEBAI/+wyxnSBbv6+wlePoeM7+p3JnUiHWUnXfJLp6/rHwbwDcZmap75KdBxcxPhTeERpBCTiojegkVU+A464zyFtxwzBhwFHz83bwdHuCWVBtcwcEC5gMQxVVkSXmmzl2xOf57q0MlqxVj4OPflNvQcmyqkASV7u91+oetF24zzF30nEhHPoFXXVLSAUhjCgqP6Al1uWUtiQMnMaQmDenMygraEW/r2iUQAcG9MnPZelcs+aDLWe9a/3drM4ETITO+cj6rifJPVjhx4zcVDgKV1DrnN7/zFD8QFdKwhBUtVH0iF7zGou9dqqx1C4Fwkc+QUcBU0+TMZsWWeSrvJpUXHrw=",
-    "value": "M7lPyYSejtRSobCu/3qsyG+AAWYyTjAozuBtsvTjg0XVCKdaDHzvdqde/6Pv98j/+22kAFyIqcPs3BtgTXuvfeU8xlkUypTLmhAbZ2v0dc1fuuQCoZ+qS4dX6qWw+EVjCeeiuvc4k63HCkFCTX0nTSGLSn85HnVnbMAPfHfx5YKmlSpsdgvxsaRWzwxJwkXFKkFTH2ltpk6hkFFbE+8jKWy0wRXoQfEXsHSVm5j1h908Qhk/+nK/I+NIaTNaMGKibF8VVJeOiAdPnpGwjeeJkg0hv5GlWWaUJ3BJU5ENu/29Q4SIf5UF7eHacjB/ksPbyAj80YIOGsBp877Wo2594Q=="
-  }
+  "download_url": "https://github.com/abdelrahmanaede-eng/TimeTracker-Updates/releases/download/v2.3.5/TimeTracker_Setup.exe",
+  "sha256": "5b0054b5e3ed566148047e2eb7059360d325f324d3f39d27e77d5a907e9f26ce",
+  "notes": ""
 }
